@@ -1,0 +1,31 @@
+{
+  "slug": "asaas-nfse-retencao-federal-optimizer",
+  "name": "asaas-nfse-retencao-federal-optimizer",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • NFS-e Federal Tax Retention Automation",
+  "pitch_summary": "Automatiza o cálculo e retenção exata de ISS, IRRF, CSLL, PIS e COFINS em NFS-e conforme legislação vigente, reduzindo erros fiscais e economizando até 18% em multas e retrabalho. Integração direta via API Asaas para emissão, split e conciliação de retenções federais em tempo real.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_federal_withholdings",
+    "emit_nfse_with_retention",
+    "reconcile_retention_payout"
+  ],
+  "sample_payload": {
+    "service_amount": 12000.0,
+    "city_code": "4205407",
+    "service_code": "1001",
+    "iss_rate": 0.03,
+    "irrf_applicable": true,
+    "csll_rate": 0.012,
+    "pis_rate": 0.0065,
+    "cofins_rate": 0.03,
+    "client_cnpj": "12.345.678/0001-90"
+  },
+  "scopes": [
+    "nfses.write",
+    "nfses.read",
+    "payments.read",
+    "customers.read"
+  ],
+  "payment_url": "https://buy.stripe.com/7sY7sN1RL2hQ0hK8ob9N31M"
+}
